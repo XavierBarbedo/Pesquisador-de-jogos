@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameScope - Pesquisa de Videojogos</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts para um design mais premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="gs-container">
+            <h1 id="logo">GameScope</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Pesquisar jogos...">
+                <select id="filterSelect">
+                    <option value="">Relevância</option>
+                    <option value="name">Nome (A-Z)</option>
+                    <option value="-released">Lançamento (Novo)</option>
+                    <option value="-rating">Melhor Avaliados</option>
+                    <option value="-added">Popularidade</option>
+                </select>
+                <button id="searchBtn">Pesquisar</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="gs-container">
+        <!-- Secção de Resultados -->
+        <section id="resultsSection">
+            <h2 id="sectionTitle">Jogos em Destaque</h2>
+            <div id="gamesGrid" class="games-grid">
+                <!-- Os cartões dos jogos serão inseridos aqui pelo JavaScript -->
+                <div class="loader">Carregando...</div>
+            </div>
+        </section>
+
+        <!-- Secção de Detalhes (Modal) -->
+        <div id="gameDetailsModal" class="gs-modal">
+            <div class="gs-modal-content">
+                <span class="close-btn">&times;</span>
+                <div id="modalBody">
+                    <!-- Detalhes do jogo serão inseridos aqui -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 RC06 - Programação de Sistemas de Comunicação | API by RAWG</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
